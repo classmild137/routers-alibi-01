@@ -12,10 +12,10 @@ excuse with a personality, not an error message.
 
 import os
 
-LINE = (
-    "I saw you were about to say 'as you can see on my screen' "
-    "and, honestly, I couldn't watch you lie like that."
-)
+SETUP = "I saw you were about to say 'as you can see on my screen' "
+PUNCH = "and, honestly, I couldn't watch you lie like that."
+
+LINE = SETUP + PUNCH
 
 
 def main() -> None:
